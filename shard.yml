@@ -1,0 +1,10 @@
+name: ara4655
+version: 0.1.0
+authors:
+  - allyxzs
+description: "DIY Solar Energy Planner — Local diy solar energy planner with goals, tasks, deadlines and on-device reminders (ARA 4655, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4655:
+    main: src/main.cr
